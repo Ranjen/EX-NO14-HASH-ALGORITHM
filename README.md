@@ -68,7 +68,7 @@ int main()
 ```
 ## Output:
 
-<img width="737" height="277" alt="image" src="https://github.com/user-attachments/assets/a90c79ae-0963-40f5-baef-21a5e4b685de" />
+
 
 
 ## Result:
